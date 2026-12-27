@@ -19,5 +19,5 @@ It can post lag alerts to a Discord webhook that you set. The README lists what 
     <CompanionPluginIds>
         <CompanionPluginId>senx.monitor</CompanionPluginId>
     </CompanionPluginIds>
-    <Commit>acc419921bb7ad13df5e2d2d4690276804655adf</Commit>
+    <Commit>69d2b9e5e89ca31ea0592f001d9620f15cd611d6</Commit>
 </PluginData>
