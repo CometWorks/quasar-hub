@@ -1,9 +1,9 @@
-# QuasarHub
+# Quasar Hub
 
 This repository is the public manifest catalog for
 [Quasar](https://github.com/CometWorks/quasar) UI plugins.
 
-QuasarHub works like MagnetarHub: it does not host plugin source. It holds small
+Quasar Hub works like Magnetar Hub: it does not host plugin source. It holds small
 XML descriptors that point to reviewed plugin repositories and pinned commits.
 Quasar can then discover, build, download, and enable UI plugins from those
 manifests.
@@ -80,7 +80,7 @@ Optional fields:
   Highlight the plugin in Quasar's UI plugin catalog without installing it.
   Recommended plugins remain opt-in.
 - `ImplicitLoading`
-  Install or update this reviewed plugin automatically from QuasarHub. First
+  Install or update this reviewed plugin automatically from Quasar Hub. First
   install enables it for the next Quasar restart; later implicit updates keep a
   user-disabled plugin disabled.
 - `AlternateVersions`
