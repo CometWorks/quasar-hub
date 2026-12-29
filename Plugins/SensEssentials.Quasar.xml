@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
-    <!-- QuasarHub descriptor, copy it to the Plugins folder of the quasar-hub repository when publishing.
-         The Magnetar plugin has its own descriptor (SensEssentials.xml) for MagnetarHub. -->
+    <!-- Quasar Hub descriptor, copy it to the Plugins folder of the quasar-hub repository when publishing.
+         The Magnetar plugin has its own descriptor (SensEssentials.xml) for Magnetar Hub. -->
 
     <!-- The ID of your plugin, never change this -->
     <Id>ebc966ec-368c-4d42-84f8-6cab1a0a9e62</Id>

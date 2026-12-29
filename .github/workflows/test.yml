@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-    - name: Checkout Plugin Hub
+    - name: Checkout Quasar Hub
       uses: actions/checkout@v4
     - uses: actions/setup-python@v4
       with:
